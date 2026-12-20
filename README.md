@@ -1,4 +1,4 @@
-# Kleiver Moreno (KIMG)
+# Kleiver Ismael Moreno García (KIMG)
 
 Estudiante de Ingeniería en Sistemas e Ingeniería en Ciberseguridad.
 
